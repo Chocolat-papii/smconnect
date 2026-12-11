@@ -1,7 +1,7 @@
 {
-  "name": "SMConnect",
-  "short_name": "SMC",
-  "description": "SMConnect builds websites that capture leads, build trust, and help your business sell while you sleep.",
+  "name": "SMTechSync",
+  "short_name": "SMTechSync",
+  "description": "SMTechSync builds websites that capture leads, build trust, and help your business sell while you sleep.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
